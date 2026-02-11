@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.app {
+  width: 95%;
+  max-width: 800px;
+  height: 90vh;
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.08);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+header {
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.chat {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+.msg {
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.user {
+  background: rgba(0,0,0,0.3);
+  text-align: right;
+}
+
+.ai {
+  background: rgba(255,255,255,0.15);
+  border-left: 4px solid #00ffc8;
+}
+
+.input-area {
+  display: flex;
+  padding: 10px;
+  gap: 10px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+textarea {
+  flex: 1;
+  resize: none;
+  height: 60px;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+  outline: none;
+}
+
+button {
+  background: rgba(0,255,200,0.8);
+  border: none;
+  border-radius: 10px;
+  padding: 0 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #00ffc8;
+}
